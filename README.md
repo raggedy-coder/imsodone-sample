@@ -6,17 +6,18 @@
 - This project is not meant to cover all best practices but effort was made to get there
 
 # Demo
+
 Light | Dark
 --- | ---
-<img width="200" alt="dark-mode" src="https://github.com/user-attachments/assets/31b5b39a-f7ec-4e2f-9988-a2669cd44987" /> | <img width="200" alt="light-mode" src="https://github.com/user-attachments/assets/e46e602d-0f88-4bba-901b-b6976730f64e" />
+<img width="200" alt="dark-mode" src="https://github.com/user-attachments/assets/1ed27f31-5b17-4aaf-b475-eb7c43f8c3ae" /> | <img width="200" alt="light-mode" src="https://github.com/user-attachments/assets/0e93aad1-fa37-4193-9f54-7bd4b304a2c3" />
 
 Easy to use | Collapsible | Clear All Past Due
 --- | --- | ---
-![easytodo200](https://github.com/user-attachments/assets/ea43e6f7-9bba-4ed0-a47b-fdb0e71ab8b0) | ![clearpastdue](https://github.com/user-attachments/assets/e3cc076b-32c6-4777-9816-b0512a367fbd) | ![clearallpastdue](https://github.com/user-attachments/assets/a6fcc795-c592-4d29-aa22-6233705bcd59)
+![easytodo200](https://github.com/user-attachments/assets/986a47d5-9e5f-483e-9c22-3caa06eb915d) | ![collapsible](https://github.com/user-attachments/assets/4222082f-60d1-49d8-a225-8aac706340fb) | ![clearallpastdue](https://github.com/user-attachments/assets/f8ed3074-8813-4915-9fc4-2c720a8c10d5)
 
 History | Edit & Delete
 --- | ---
-<img width="200" alt="completed-history" src="https://github.com/user-attachments/assets/994f9a8c-65aa-4f86-ac74-459ef588c814" /> | ![edit](https://github.com/user-attachments/assets/b411cf21-b0be-43c3-8129-66386203bed5)
+<img width="200" alt="completed-history" src="https://github.com/user-attachments/assets/5b2dcaa4-f0b4-456d-a1da-9f764aaa8763" /> | ![edit](https://github.com/user-attachments/assets/f86b7559-ab4a-4555-ab7b-653a9032f57b)
 
 # Coding Guidelines
 Primarily follows the rules set by [Swift.org](https://www.swift.org/documentation/api-design-guidelines/)
